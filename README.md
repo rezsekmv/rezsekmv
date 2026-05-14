@@ -1,6 +1,6 @@
 ## Hi, I'm Máté Rezsek
 
-A full stack web developer from Hungary. I've finished the masters in computer science in BME university. I'm 25 and I have about 5 years of experience in web development, but I often use other tools than that. For example cloud, ai or anything that seems fun to try. Check out my repos if I got your interest! 😉
+A full stack web developer from Hungary. I've finished the masters in computer science in BME university. I'm 27 and I have about 7 years of experience in web development, but I often use other tools than that. For example cloud, ai or anything that seems fun to try. Check out my repos if I got your interest! 😉
 
 ---
 
