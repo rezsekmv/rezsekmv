@@ -119,6 +119,7 @@ a:hover { text-decoration: underline; }
   gap: 24px;
   align-items: start;
 }
+.repo-body > * { min-width: 0; }
 
 /* ---------- file list ---------- */
 .file-list {
