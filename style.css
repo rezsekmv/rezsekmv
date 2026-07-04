@@ -1,0 +1,468 @@
+/* ==========================================================================
+   8-BIT RPG CHARACTER SHEET — rezsekmv.hu
+   ========================================================================== */
+
+:root {
+  --bg: #0f1030;
+  --panel: #1a1b4b;
+  --border: #ffffff;
+  --yellow: #ffd400;
+  --green: #4ade80;
+  --red: #ff4d5e;
+  --blue: #4dc3ff;
+  --text: #e8e8ff;
+}
+
+* { box-sizing: border-box; }
+
+::selection {
+  background: var(--yellow);
+  color: #1a1b4b;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'VT323', monospace;
+  font-size: 20px;
+  line-height: 1.4;
+  /* subtle pixel-star grid */
+  background-image:
+    radial-gradient(rgba(255,255,255,0.35) 1px, transparent 1px),
+    radial-gradient(rgba(255,255,255,0.18) 1px, transparent 1px);
+  background-size: 48px 48px, 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+h1, h2, h3 {
+  font-family: 'Press Start 2P', monospace;
+  margin: 0;
+}
+
+a {
+  color: var(--yellow);
+  text-decoration: none;
+}
+a::before {
+  content: "";
+}
+a:hover::before {
+  content: "▶ ";
+}
+
+.crt-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ---------- NES double-border dialog panel ---------- */
+.panel, .dialog-box, .skill-box, .item-card, .quest {
+  background: var(--panel);
+  border: 4px solid var(--border);
+  outline: 2px solid var(--panel);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 2px var(--border);
+  border-radius: 0;
+  image-rendering: pixelated;
+}
+
+.panel {
+  padding: 20px;
+  margin: 4px;
+}
+
+.panel-title {
+  font-size: 16px;
+  color: var(--yellow);
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+/* ---------- HEADER: CHARACTER PANEL ---------- */
+.panel-char {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.portrait-frame {
+  flex: 0 0 auto;
+  border: 4px solid var(--border);
+  outline: 2px solid var(--panel);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 2px var(--border);
+  width: 128px;
+  height: 128px;
+  overflow: hidden;
+  background: #000;
+}
+
+.portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+  filter: contrast(1.1) saturate(1.2);
+}
+
+.char-stats {
+  flex: 1 1 260px;
+  min-width: 240px;
+}
+
+.char-name {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.char-class,
+.char-loc {
+  font-family: 'VT323', monospace;
+  font-size: 22px;
+  margin: 4px 0;
+  color: var(--blue);
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.bar-label {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  width: 32px;
+  flex: 0 0 auto;
+}
+
+.bar {
+  flex: 1 1 auto;
+  height: 16px;
+  background: #0a0a20;
+  border: 2px solid var(--border);
+  padding: 2px;
+  min-width: 100px;
+}
+
+.bar-fill {
+  height: 100%;
+}
+
+.bar-hp .bar-fill { background: repeating-linear-gradient(90deg, var(--red) 0 6px, #b3222f 6px 8px); }
+.bar-mp .bar-fill { background: repeating-linear-gradient(90deg, var(--blue) 0 6px, #1f6f99 6px 8px); }
+.bar-xp .bar-fill { background: repeating-linear-gradient(90deg, var(--yellow) 0 6px, #b39400 6px 8px); }
+
+.bar-note {
+  font-size: 16px;
+  color: #b8b8e0;
+  flex: 0 0 auto;
+}
+
+.menu-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+  color: var(--yellow);
+}
+.menu-link:hover::before { content: ""; }
+
+.cursor-blink {
+  display: inline-block;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ---------- STORY PANEL ---------- */
+.dialog-box {
+  position: relative;
+  padding: 20px 20px 32px;
+}
+
+.story-text {
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+.story-text:last-of-type {
+  margin-bottom: 0;
+}
+
+.story-text.reveal {
+  overflow: hidden;
+  white-space: normal;
+}
+
+.dialog-arrow {
+  position: absolute;
+  right: 16px;
+  bottom: 8px;
+  color: var(--yellow);
+  font-size: 20px;
+  animation: blink 1s steps(1) infinite;
+}
+
+/* ---------- QUEST LOG ---------- */
+.quest {
+  padding: 14px 18px;
+  margin-bottom: 14px;
+}
+
+.quest:last-child {
+  margin-bottom: 0;
+}
+
+.quest-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+  line-height: 1.8;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.quest-done { color: var(--green); }
+.quest-progress { color: var(--yellow); }
+
+.quest-xp {
+  font-family: 'VT323', monospace;
+  font-size: 18px;
+  color: #b8b8e0;
+  margin-left: auto;
+}
+
+.quest-text {
+  font-size: 21px;
+  margin: 10px 0 0;
+  color: var(--text);
+}
+
+.quest-active {
+  border-color: var(--yellow);
+  box-shadow: 0 0 0 2px var(--yellow);
+}
+
+/* ---------- SKILLS ---------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.skill-box {
+  padding: 14px 16px;
+}
+
+.skill-box-title {
+  font-size: 12px;
+  color: var(--yellow);
+  margin-bottom: 10px;
+}
+
+.skill-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  font-size: 20px;
+}
+
+.skill-name {
+  color: var(--text);
+}
+
+.skill-bar {
+  font-family: 'VT323', monospace;
+  color: var(--blue);
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* ---------- INVENTORY / PROJECTS ---------- */
+.inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.item-card {
+  position: relative;
+  padding: 18px;
+}
+
+.rarity-badge {
+  position: absolute;
+  top: -14px;
+  right: 12px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  padding: 6px 8px;
+  border: 3px solid var(--border);
+  color: #1a1b4b;
+}
+
+.rarity-rare { background: var(--blue); }
+.rarity-epic { background: #b967ff; }
+
+.item-frame {
+  border: 3px solid var(--border);
+  overflow: hidden;
+  margin-bottom: 14px;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.item-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+  filter: contrast(1.05) saturate(0.9);
+}
+
+.item-name {
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.item-text {
+  font-size: 21px;
+  margin: 0 0 14px;
+}
+
+.drop-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.drop-label {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: var(--yellow);
+  margin-right: 4px;
+}
+
+.loot {
+  font-family: 'VT323', monospace;
+  font-size: 16px;
+  background: #0a0a20;
+  border: 2px solid var(--border);
+  padding: 2px 8px;
+  color: var(--green);
+}
+
+/* ---------- FOOTER / SAVE SCREEN ---------- */
+.save-screen {
+  background: var(--panel);
+  border: 4px solid var(--border);
+  outline: 2px solid var(--panel);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 2px var(--border);
+  margin: 4px;
+  padding: 18px;
+  text-align: center;
+}
+
+.save-text {
+  font-size: 18px;
+  margin: 0 0 14px;
+  color: var(--green);
+}
+
+.save-links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pixel-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 11px;
+  color: var(--yellow);
+  border: 2px solid var(--border);
+  padding: 10px 14px;
+  background: #0a0a20;
+}
+
+.pixel-btn:hover {
+  background: var(--yellow);
+  color: #1a1b4b;
+}
+.pixel-btn:hover::before { content: ""; }
+
+/* ---------- KONAMI EASTER EGG ---------- */
+.portrait.flipped {
+  transform: scaleX(-1);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 640px) {
+  .skills-grid,
+  .inventory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-char {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .bar-row {
+    justify-content: center;
+  }
+
+  .quest-title {
+    font-size: 11px;
+  }
+
+  .quest-xp {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  body { font-size: 18px; }
+
+  .panel-title { font-size: 12px; }
+  .char-name { font-size: 14px; }
+  .quest-title { font-size: 10px; }
+  .skill-box-title { font-size: 10px; }
+  .item-name { font-size: 12px; }
+  .menu-link { font-size: 10px; }
+  .pixel-btn { font-size: 10px; padding: 8px 10px; }
+  .rarity-badge { font-size: 8px; }
+
+  .crt-wrap {
+    padding: 12px 10px 40px;
+  }
+
+  .panel {
+    padding: 14px;
+  }
+}

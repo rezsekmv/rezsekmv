@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rezsek Máté - Full Stack Fejlesztő Portfólió</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="crt-wrap">
+
+  <!-- HEADER: CHARACTER SHEET -->
+  <section class="panel panel-char">
+    <div class="portrait-frame">
+      <img id="profile-pic" src="assets/profil.jpg" alt="Rezsek Máté Vencel profilképe" class="portrait">
+    </div>
+    <div class="char-stats">
+      <h1 class="char-name">REZSEK MÁTÉ VENCEL</h1>
+      <p class="char-class">CLASS: WEBFEJLESZTŐ ▸ FULL STACK</p>
+      <p class="char-loc">LVL 27 · BUDAPEST XI. GUILD</p>
+
+      <div class="bar-row">
+        <span class="bar-label">HP</span>
+        <div class="bar bar-hp"><div class="bar-fill" style="width:90%"></div></div>
+        <span class="bar-note">COFFEE</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">MP</span>
+        <div class="bar bar-mp"><div class="bar-fill" style="width:75%"></div></div>
+        <span class="bar-note">CREATIVITY</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">XP</span>
+        <div class="bar bar-xp"><div class="bar-fill" style="width:100%"></div></div>
+        <span class="bar-note">MSc COMPLETE</span>
+      </div>
+
+      <a class="menu-link" href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">
+        <span class="cursor-blink">▶</span> ÜZENJ NEKEM
+      </a>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="panel panel-story">
+    <h2 class="panel-title">A HŐS TÖRTÉNETE</h2>
+    <div class="dialog-box">
+      <p class="story-text" id="story-text-1">27 éves, BME-n mérnökinformatikus mester szakon végzett webfejlesztő vagyok Budapest XI. kerületéből. Szeretek különféle programokat készíteni szabadidőmben és munkahelyen egyaránt.</p>
+      <p class="story-text" id="story-text-2">Szeretek új technológiákkal megismerkedni, így ezt az oldalt is egy számomra eddig ismeretlen stílusban építettem újra: 8-bit RPG karakterlapként.</p>
+      <span class="dialog-arrow">▼</span>
+    </div>
+  </section>
+
+  <!-- QUEST LOG -->
+  <section class="panel panel-quests">
+    <h2 class="panel-title">QUEST LOG</h2>
+
+    <div class="quest">
+      <h3 class="quest-title quest-done">✔ TELJESÍTVE — Szent Margit Gimnázium (2011–2017) <span class="quest-xp">+500 XP</span></h3>
+    </div>
+
+    <div class="quest">
+      <h3 class="quest-title quest-done">✔ TELJESÍTVE — BME Alapképzés (2017–2021) <span class="quest-xp">+2000 XP</span></h3>
+      <p class="quest-text">Villamosmérnöki karon mérnökinformatikus szakon szereztem diplomát. Szakdolgozatom során a Connect4 nevű társasjátékhoz fejlesztettem mesterséges intelligenciával működő algoritmusokat.</p>
+    </div>
+
+    <div class="quest quest-active">
+      <h3 class="quest-title quest-progress">⚔ FOLYAMATBAN — Nova Services Zrt. (2020–) <span class="quest-xp">+9999 XP</span></h3>
+      <p class="quest-text">Egy magyarországi nagy biztosító cégnek fejlesztettem, ahol több projektben is részt vettem: KGFB biztosítás kötő, MFO biztosítás kötő és Élet biztosítás kötő alkalmazások. Utóbbi kettőnél már frontend vezetőfejlesztői szerepet töltöttem be.</p>
+    </div>
+
+    <div class="quest">
+      <h3 class="quest-title quest-done">✔ TELJESÍTVE — BME Mesterképzés (2021–2024) <span class="quest-xp">+5000 XP</span></h3>
+      <p class="quest-text">Munka közben folytattam tanulmányaimat az egyetemen. Diplomamunkámat az AWS sokrétű szolgáltatásairól írtam.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="panel panel-skills">
+    <h2 class="panel-title">KÉPESSÉGEK</h2>
+    <div class="skills-grid">
+
+      <div class="skill-box">
+        <h3 class="skill-box-title">FRONTEND</h3>
+        <div class="skill-row"><span class="skill-name">React</span><span class="skill-bar">████████░░</span></div>
+        <div class="skill-row"><span class="skill-name">Angular</span><span class="skill-bar">████████░░</span></div>
+        <div class="skill-row"><span class="skill-name">Redux</span><span class="skill-bar">███████░░░</span></div>
+        <div class="skill-row"><span class="skill-name">TypeScript</span><span class="skill-bar">█████████░</span></div>
+        <div class="skill-row"><span class="skill-name">JavaScript</span><span class="skill-bar">█████████░</span></div>
+      </div>
+
+      <div class="skill-box">
+        <h3 class="skill-box-title">BACKEND</h3>
+        <div class="skill-row"><span class="skill-name">Java</span><span class="skill-bar">███████░░░</span></div>
+        <div class="skill-row"><span class="skill-name">Spring</span><span class="skill-bar">███████░░░</span></div>
+        <div class="skill-row"><span class="skill-name">Node.js</span><span class="skill-bar">████████░░</span></div>
+        <div class="skill-row"><span class="skill-name">Python</span><span class="skill-bar">██████░░░░</span></div>
+        <div class="skill-row"><span class="skill-name">SQL</span><span class="skill-bar">███████░░░</span></div>
+      </div>
+
+      <div class="skill-box">
+        <h3 class="skill-box-title">ESZKÖZÖK</h3>
+        <div class="skill-row"><span class="skill-name">Git</span><span class="skill-bar">█████████░</span></div>
+        <div class="skill-row"><span class="skill-name">Docker</span><span class="skill-bar">███████░░░</span></div>
+        <div class="skill-row"><span class="skill-name">AWS</span><span class="skill-bar">████████░░</span></div>
+      </div>
+
+      <div class="skill-box">
+        <h3 class="skill-box-title">NYELVEK</h3>
+        <div class="skill-row"><span class="skill-name">Magyar</span><span class="skill-bar">██████████</span></div>
+        <div class="skill-row"><span class="skill-name">Angol</span><span class="skill-bar">████████░░</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INVENTORY / PROJECTS -->
+  <section class="panel panel-inventory">
+    <h2 class="panel-title">LEGYŐZÖTT BOSSOK</h2>
+    <div class="inventory-grid">
+
+      <div class="item-card">
+        <span class="rarity-badge rarity-rare">RITKA</span>
+        <div class="item-frame">
+          <img src="assets/connect4.png" alt="Connect4 AI" class="item-img">
+        </div>
+        <h3 class="item-name">CONNECT4 AI</h3>
+        <p class="item-text">Egy telefonos alkalmazás, melyben játszani lehet a Connect4 játékkal. Egyszemélyes játékmódot is ki lehet próbálni, ekkor kétféle mesterséges intelligencia ellenfél közül lehet választani.</p>
+        <div class="drop-list">
+          <span class="drop-label">DROP:</span>
+          <span class="loot">React Native</span>
+          <span class="loot">Typescript</span>
+          <span class="loot">AI</span>
+          <span class="loot">Neurális hálók</span>
+        </div>
+      </div>
+
+      <div class="item-card">
+        <span class="rarity-badge rarity-epic">EPIKUS</span>
+        <div class="item-frame">
+          <img src="assets/shopping.png" alt="Bevásárló lista" class="item-img">
+        </div>
+        <h3 class="item-name">BEVÁSÁRLÓ LISTA</h3>
+        <p class="item-text">Sok funkciós bevásárló lista, mely websocket segítségével valós időben frissíti az adatokat. Több különleges funkcióval is rendelkezik. Egy ilyen, hogy a vásárláskor kapott blokkot képként fel lehet tölteni, amiből az alkalmazás kielemzi a termékek árát. Az alkalmazás backendje kivétel nélkül AWS szolgáltatásokon fut.</p>
+        <div class="drop-list">
+          <span class="drop-label">DROP:</span>
+          <span class="loot">React Native</span>
+          <span class="loot">Typescript</span>
+          <span class="loot">AWS</span>
+          <span class="loot">Websocket</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER / SAVE SCREEN -->
+  <footer class="save-screen">
+    <p class="save-text">MENTÉS KÉSZ. Készítette: Rezsek Máté Vencel · © 2025</p>
+    <div class="save-links">
+      <a class="pixel-btn" href="https://github.com/rezsekmv" target="_blank" rel="noopener">[ GITHUB ]</a>
+      <a class="pixel-btn" href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">[ LINKEDIN ]</a>
+    </div>
+  </footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
