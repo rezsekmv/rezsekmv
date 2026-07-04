@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rezsek Máté - Full Stack Fejlesztő Portfólió</title>
+<meta name="description" content="Rezsek Máté Vencel, Full Stack Fejlesztő és vezető fejlesztő a Nova Services-nél. Élő státusz dashboard formájában: tapasztalat, projektek, készségek." />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a2746'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='18' fill='%237d9be0' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-brand">REZSEK<span>.</span>DEV</div>
+  <div class="topbar-status"><span class="status-dot"></span>rendszer aktív</div>
+</header>
+
+<main class="bento">
+
+  <!-- 01 IDENTITÁS -->
+  <article class="tile span-2 row-2" style="--i:1">
+    <div class="tile-label">01 · IDENTITÁS</div>
+    <div class="identity-main">
+      <img class="identity-portrait" src="assets/profil.jpg" alt="Rezsek Máté Vencel portréja" width="76" height="76" />
+      <div class="identity-text">
+        <h1>Rezsek Máté Vencel</h1>
+        <p class="identity-role">Full Stack Fejlesztő · Vezető fejlesztő @ Nova Services</p>
+      </div>
+    </div>
+    <div class="identity-meta">
+      <span class="status-dot"></span> elérhető
+      <span class="sep">·</span> 27 éves
+      <span class="sep">·</span> Budapest, XI. kerület
+    </div>
+  </article>
+
+  <!-- 02 KÓD OBJEKTUM -->
+  <article class="tile span-2 row-2" style="--i:2">
+    <div class="tile-label">02 · KÓD.OBJEKTUM</div>
+    <pre class="code-block"><code><span class="tok-kw">const</span> <span class="tok-var">rezsek</span> <span class="tok-punc">=</span> <span class="tok-punc">{</span>
+  <span class="tok-key">szerep</span><span class="tok-punc">:</span> <span class="tok-str">"Full Stack Fejlesztő"</span><span class="tok-punc">,</span>
+  <span class="tok-key">cég</span><span class="tok-punc">:</span> <span class="tok-str">"Nova Services"</span><span class="tok-punc">,</span>
+  <span class="tok-key">pozíció</span><span class="tok-punc">:</span> <span class="tok-str">"Vezető fejlesztő"</span><span class="tok-punc">,</span>
+  <span class="tok-key">stack</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"Angular"</span><span class="tok-punc">,</span> <span class="tok-str">"React"</span><span class="tok-punc">,</span> <span class="tok-str">"Spring"</span><span class="tok-punc">,</span> <span class="tok-str">"Java"</span><span class="tok-punc">,</span> <span class="tok-str">"AWS"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+  <span class="tok-key">tapasztalat</span><span class="tok-punc">:</span> <span class="tok-str">"5+ év"</span><span class="tok-punc">,</span>
+  <span class="tok-key">szakdolgozatok</span><span class="tok-punc">:</span> <span class="tok-num">2</span><span class="tok-punc">,</span>
+  <span class="tok-key">elérhető</span><span class="tok-punc">:</span> <span class="tok-bool">true</span><span class="tok-punc">,</span>
+  <span class="tok-key">hely</span><span class="tok-punc">:</span> <span class="tok-str">"Budapest, XI."</span>
+<span class="tok-punc">}</span><span class="tok-punc">;</span></code></pre>
+  </article>
+
+  <!-- 03 ÓRA -->
+  <article class="tile" style="--i:3">
+    <div class="tile-label">03 · ÉLŐ ÓRA</div>
+    <div class="clock-time" id="clock" aria-live="off">--:--:--</div>
+    <div class="clock-date" id="clock-date">---- . -- . --.</div>
+    <div class="clock-caption">Budapest · most</div>
+  </article>
+
+  <!-- 04 METRIKA -->
+  <article class="tile" style="--i:4">
+    <div class="tile-label">04 · METRIKA</div>
+    <div class="stat-number">5+</div>
+    <div class="stat-caption">év a Nova Services-nél</div>
+  </article>
+
+  <!-- 05 METRIKA -->
+  <article class="tile" style="--i:5">
+    <div class="tile-label">05 · METRIKA</div>
+    <div class="stat-number">27</div>
+    <div class="stat-caption">éves szoftverfejlesztő</div>
+  </article>
+
+  <!-- 06 METRIKA -->
+  <article class="tile" style="--i:6">
+    <div class="tile-label">06 · METRIKA</div>
+    <div class="stat-number">2</div>
+    <div class="stat-caption">szakdolgozat (BSc + MSc)</div>
+  </article>
+
+  <!-- 07 BEMUTATKOZÁS -->
+  <article class="tile span-2" style="--i:7">
+    <div class="tile-label">07 · BEMUTATKOZÁS</div>
+    <p class="bio-text">Szoftverfejlesztőként nemcsak munkaként, hanem hobbiként is tekintek a szakmámra. Gyorsan tanulok, és kifejezetten motivál, ha új technológiákat ismerhetek meg – jelenleg például az AI felfedezése inspirál leginkább. Nem riadok vissza az ismeretlen kihívásoktól, sőt, ezek visznek előre. Munkámat hatékonyság, eredményorientáltság és mély technikai tudás jellemzi, amit fejlett kommunikációs készségeim is támogatnak. Szabadidőmben szívesen sportolok, különösen a labdajátékok állnak hozzám közel.</p>
+    <p class="bio-note">BME-n mérnökinformatikus mester szakon végeztem.</p>
+  </article>
+
+  <!-- 08 TANULMÁNYOK -->
+  <article class="tile span-2" style="--i:8">
+    <div class="tile-label">08 · TANULMÁNYOK</div>
+    <div class="edu-item">
+      <div class="edu-degree">Mérnökinformatikus MSc — BME</div>
+      <div class="edu-meta">2021 – 2023</div>
+      <div class="edu-thesis">Diplomamunka: bevásárlólista app, AWS szolgáltatásokra építve.</div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-degree">Mérnökinformatikus BSc — BME</div>
+      <div class="edu-meta">2017 – 2021</div>
+      <div class="edu-thesis">Szakdolgozat: Connect4 AI.</div>
+    </div>
+  </article>
+
+  <!-- 09 TAPASZTALAT -->
+  <article class="tile span-2 row-2" style="--i:9">
+    <div class="tile-label">09 · TAPASZTALAT</div>
+    <div class="exp-header">
+      <h2>Nova Services Zrt. · 2020 – jelenleg</h2>
+      <span class="exp-sector">banki &amp; biztosítási szektor</span>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-role-row">
+        <span class="exp-role">Vezető fejlesztő</span>
+        <span class="exp-dates">2022 – jelenleg</span>
+      </div>
+      <p class="exp-desc">Rövid idő alatt annyi tapasztalatot szereztem, hogy vezető fejlesztőként a kódolás mellett frontend és backend területen is 5-6 fős fejlesztői csapatokat vezettem.</p>
+      <div class="tag-row">
+        <span class="tag">Angular</span><span class="tag">Spring</span><span class="tag">Java</span><span class="tag">Docker</span><span class="tag">Nginx</span><span class="tag">Openshift</span>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-role-row">
+        <span class="exp-role">Frontend fejlesztő</span>
+        <span class="exp-dates">2021 – 2022</span>
+      </div>
+      <p class="exp-desc">Angular kliensoldali és Spring BFF alkalmazások fejlesztésében vettem részt, webes és mobilalkalmazások számára egyaránt.</p>
+      <div class="tag-row">
+        <span class="tag">Angular</span><span class="tag">Spring</span><span class="tag">Java</span><span class="tag">Webview</span><span class="tag">Docker</span><span class="tag">Openshift</span>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-role-row">
+        <span class="exp-role">Java fejlesztő</span>
+        <span class="exp-dates">2020 – 2021</span>
+      </div>
+      <p class="exp-desc">Megismertem a J2EE technológiát egy nagy banki alkalmazás fejlesztése során, ahol új funkciókat készítettem.</p>
+      <div class="tag-row">
+        <span class="tag">Java</span><span class="tag">Spring MVC</span><span class="tag">Weblogic</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- 10 KÉSZSÉGEK -->
+  <article class="tile span-2 row-2" style="--i:10">
+    <div class="tile-label">10 · KÉSZSÉGEK</div>
+
+    <div class="skill-group">
+      <h3>Frontend</h3>
+      <div class="skill-row"><span class="skill-name">TypeScript</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">Angular</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i></span></div>
+      <div class="skill-row"><span class="skill-name">React</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">React Native</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i></span></div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Backend</h3>
+      <div class="skill-row"><span class="skill-name">Java</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">Spring</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">Python</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">Node.js</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">WS / REST</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i></span></div>
+    </div>
+
+    <div class="skill-group">
+      <h3>DevOps</h3>
+      <div class="skill-row"><span class="skill-name">Docker</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">Kubernetes</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></span></div>
+      <div class="skill-row"><span class="skill-name">AWS</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i></span></div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Egyéb</h3>
+      <div class="skill-row"><span class="skill-name">Git</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i></span></div>
+      <div class="skill-row"><span class="skill-name">Jira</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i></span></div>
+      <div class="skill-row"><span class="skill-name">AI</span><span class="skill-meter" aria-hidden="true"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i><i class="seg"></i></span></div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Nyelvek</h3>
+      <div class="lang-row"><span>Magyar</span><span class="lang-level">anyanyelvi</span></div>
+      <div class="lang-row"><span>Angol</span><span class="lang-level">társalgási szint</span></div>
+    </div>
+  </article>
+
+  <!-- 11 TANÚSÍTVÁNYOK -->
+  <article class="tile span-2" style="--i:11">
+    <div class="tile-label">11 · TANÚSÍTVÁNYOK</div>
+    <div class="cert-item">
+      <span class="cert-name">Angular Workshop</span>
+      <span class="cert-meta">Angular Architects · 2025</span>
+    </div>
+    <div class="cert-item">
+      <span class="cert-name">AWS Certified Developer</span>
+      <span class="cert-meta">Amazon · 2024</span>
+    </div>
+  </article>
+
+  <!-- 12 PROJEKT — Unibite (compact, no image) -->
+  <article class="tile span-2" style="--i:12">
+    <div class="tile-label">12 · PROJEKT</div>
+    <div class="proj-mono">U<span>2025</span></div>
+    <div class="project-title-row">
+      <h3>Unibite okos fogvédő</h3>
+    </div>
+    <p class="project-desc">Okos fogvédő eszközhöz fejlesztettem átfogó mobilalkalmazást, amely az eszköz összes funkcióját kezeli, hasonlóan egy okosóra szoftveréhez. Közreműködtem a beágyazott rendszer fejlesztésében és implementáltam Bluetooth Low Energy kommunikációs protokollokat.</p>
+    <div class="tag-row">
+      <span class="tag">React Native</span><span class="tag">Supabase</span><span class="tag">Bluetooth LE</span><span class="tag">Beágyazott rendszerek</span><span class="tag">C++</span>
+    </div>
+  </article>
+
+  <!-- 13 PROJEKT — Connect4 -->
+  <article class="tile span-2 row-2" style="--i:13">
+    <div class="tile-label">13 · PROJEKT</div>
+    <div class="project-image-frame">
+      <img src="assets/connect4.png" alt="Connect4 AI mobiljáték képernyőképe" loading="lazy" />
+    </div>
+    <div class="project-title-row">
+      <h2>Connect4 AI</h2>
+      <span class="project-badge">2020 · BSc szakdolgozat</span>
+    </div>
+    <p class="project-desc">BSc szakdolgozatom keretében egy Connect4 nevű mobiljátékot fejlesztettem, amelyhez többféle mesterséges intelligencia alapú ellenfelet készítettem, és ezek különböző megközelítéseit elemeztem.</p>
+    <div class="tag-row">
+      <span class="tag">React Native</span><span class="tag">Python</span><span class="tag">AI</span><span class="tag">Neurális hálók</span>
+    </div>
+  </article>
+
+  <!-- 14 PROJEKT — Bevásárló lista -->
+  <article class="tile span-2 row-2" style="--i:14">
+    <div class="tile-label">14 · PROJEKT</div>
+    <div class="project-image-frame">
+      <img src="assets/shopping.png" alt="Bevásárló lista alkalmazás képernyőképe" loading="lazy" />
+    </div>
+    <div class="project-title-row">
+      <h2>Bevásárló lista alkalmazás</h2>
+      <span class="project-badge">2023 · MSc szakdolgozat</span>
+    </div>
+    <p class="project-desc">MSc szakdolgozatomban egy bevásárlólista alkalmazást fejlesztettem, amely képes blokkok felismerésére, valamint valós idejű megosztásra és szerkesztésre. A backend kivétel nélkül AWS szolgáltatásokon fut.</p>
+    <div class="tag-row">
+      <span class="tag">React Native</span><span class="tag">Android</span><span class="tag">AWS</span><span class="tag">Serverless</span><span class="tag">OAuth 2.0</span>
+    </div>
+  </article>
+
+  <!-- 15 PROJEKT — Leltár (compact, tall) -->
+  <article class="tile row-2" style="--i:15">
+    <div class="tile-label">15 · PROJEKT</div>
+    <div class="proj-mono">L<span>2024</span></div>
+    <div class="project-title-row">
+      <h3>Leltár program</h3>
+    </div>
+    <p class="project-desc">Electronnal készült, platformfüggetlen leltárkezelő alkalmazást fejlesztettem, szűrési, rendezési és vonalkódolvasási funkciókkal.</p>
+    <div class="tag-row">
+      <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="tag">Electron</span>
+    </div>
+  </article>
+
+  <!-- 16 PROJEKT — Portfólió (compact, tall) -->
+  <article class="tile row-2" style="--i:16">
+    <div class="tile-label">16 · PROJEKT</div>
+    <div class="proj-mono">P<span>2024</span></div>
+    <div class="project-title-row">
+      <h3>Portfólió weboldal</h3>
+    </div>
+    <p class="project-desc">Fejlesztői portfólió weboldalt készítettem (rezsekmv.hu). Ez a repó maga is ehhez tartozik.</p>
+    <div class="tag-row">
+      <span class="tag">Svelte</span><span class="tag">AWS</span><span class="tag">SEO</span><span class="tag">CSS</span>
+    </div>
+  </article>
+
+  <!-- 17 KAPCSOLAT -->
+  <article class="tile span-2 row-2" style="--i:17">
+    <div class="tile-label">17 · KAPCSOLAT</div>
+    <div class="contact-list">
+      <a class="contact-row" href="https://github.com/rezsekmv" target="_blank" rel="noopener">
+        <span class="contact-tag">GH</span> github.com/rezsekmv
+      </a>
+      <a class="contact-row" href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">
+        <span class="contact-tag">IN</span> LinkedIn profil
+      </a>
+      <a class="contact-row" href="mailto:rezsekmv@gmail.com">
+        <span class="contact-tag">@</span> rezsekmv@gmail.com
+      </a>
+      <a class="contact-row" href="tel:+36309905544">
+        <span class="contact-tag">TEL</span> +36 30 990 5544
+      </a>
+      <div class="contact-row">
+        <span class="contact-tag">LOC</span> Budapest, XI. kerület
+      </div>
+    </div>
+    <div class="cta-row">
+      <a class="button button--primary" href="assets/cv.html" target="_blank" rel="noopener">Önéletrajz megtekintése</a>
+      <a class="button button--ghost" href="assets/cv-en.html" target="_blank" rel="noopener">EN</a>
+    </div>
+  </article>
+
+</main>
+
+<footer class="footer">Készítette: Rezsek Máté Vencel · © 2025</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
