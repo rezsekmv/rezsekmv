@@ -205,9 +205,13 @@ p { margin: 0; }
   padding-bottom: 5.5rem;
   border-bottom: 1px solid var(--border);
   margin-bottom: 5.5rem;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+/* Only hide for the reveal animation when JS is present, so content stays
+   visible without JS (crawlers, link previews, JS failure). */
+.js .section {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
 }
 .section:last-child {
   border-bottom: none;

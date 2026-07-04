@@ -17,7 +17,9 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }
+      // threshold 0 => fires as soon as any pixel enters, so sections taller
+      // than the viewport still reveal reliably.
+      { threshold: 0, rootMargin: '0px 0px -8% 0px' }
     );
     revealEls.forEach((el) => revealObserver.observe(el));
   }
