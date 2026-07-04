@@ -186,7 +186,7 @@ figcaption {
   margin: 0 0 1em;
 }
 
-.drop-cap::first-letter {
+.drop-cap .dc {
   font-family: "Playfair Display", serif;
   font-weight: 900;
   font-size: 3.6rem;
@@ -445,35 +445,5 @@ figcaption {
 
   .ad-grid {
     grid-template-columns: 1fr;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  body {
-    background-color: #17140f;
-    color: #e8e0cf;
-  }
-
-  :root {
-    --paper: #17140f;
-    --ink: #e8e0cf;
-  }
-
-  .masthead-sub,
-  .subhead,
-  .brief-place,
-  .keywords,
-  .classifieds-sub,
-  .impresszum .footer-text,
-  .continuation {
-    color: #b8ac8f;
-  }
-
-  .lead-body {
-    column-rule-color: #4a4433;
-  }
-
-  .page::after {
-    background: linear-gradient(135deg, transparent 50%, rgba(0, 0, 0, 0.35) 50%);
   }
 }
