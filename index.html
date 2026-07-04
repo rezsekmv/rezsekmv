@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Rezsek Máté - Full Stack Fejlesztő Portfólió</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bezel">
+  <div class="screen" id="screen">
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+    <div class="crt-flicker"></div>
+    <div class="terminal" id="terminal" tabindex="0">
+      <div id="output"></div>
+      <div class="input-line" id="input-line">
+        <span class="prompt">guest@rezsekmv.hu:~$</span>
+        <span id="typed"></span><span class="cursor">█</span>
+      </div>
+    </div>
+    <input type="text" id="hidden-input" autocomplete="off" autocapitalize="off" spellcheck="false">
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
