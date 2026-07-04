@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Rezsek Máté - Full Stack Fejlesztő Portfólió</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="boot-screen">REZSEK OS indítása...</div>
+
+<div id="desktop">
+  <div class="desktop-icons">
+    <div class="icon oi" data-window="about" tabindex="0">
+      <div class="icon-glyph">📄</div>
+      <div class="icon-label">Rólam.txt</div>
+    </div>
+    <div class="icon oi" data-window="timeline" tabindex="0">
+      <div class="icon-glyph">🕑</div>
+      <div class="icon-label">Idővonal</div>
+    </div>
+    <div class="icon oi" data-window="projects" tabindex="0">
+      <div class="icon-glyph">📁</div>
+      <div class="icon-label">Projektek</div>
+    </div>
+    <div class="icon oi" data-window="tech" tabindex="0">
+      <div class="icon-glyph">⚙️</div>
+      <div class="icon-label">Technológiák</div>
+    </div>
+    <div class="icon oi" data-window="photo" tabindex="0">
+      <div class="icon-glyph">🖼</div>
+      <div class="icon-label">profil.jpg</div>
+    </div>
+  </div>
+
+  <div id="windows-layer"></div>
+</div>
+
+<div id="taskbar">
+  <button id="start-btn" class="raised">🪟 Start</button>
+  <div id="taskbar-buttons"></div>
+  <div id="tray" class="sunken"><span id="clock">00:00</span> <span>🔊</span></div>
+</div>
+
+<div id="start-menu" class="raised hidden">
+  <div class="start-sidebar"><span>REZSEK OS</span></div>
+  <div class="start-items">
+    <div class="start-item" data-submenu="programs">🖥 Programok ▸</div>
+    <div class="submenu" id="submenu-programs">
+      <div class="start-item" data-window="connect4">🎮 connect4.exe</div>
+      <div class="start-item" data-window="shopping">🛒 bevasarlo_lista.exe</div>
+    </div>
+    <div class="start-item" data-submenu="docs">📄 Dokumentumok ▸</div>
+    <div class="submenu" id="submenu-docs">
+      <div class="start-item" data-window="about">📄 Rólam.txt</div>
+      <div class="start-item" data-window="timeline">🕑 Idővonal</div>
+    </div>
+    <div class="start-item" data-window="tech">⚙️ Beállítások</div>
+    <div class="start-item" data-window="namejegy">❔ Névjegy</div>
+    <hr>
+    <a class="start-item link" href="https://github.com/rezsekmv" target="_blank" rel="noopener">🔗 GitHub ↗</a>
+    <a class="start-item link" href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">🔗 LinkedIn ↗</a>
+    <hr>
+    <div class="start-item" id="shutdown-item">🔌 Leállítás...</div>
+  </div>
+</div>
+
+<div id="msgbox-overlay" class="hidden">
+  <div id="msgbox" class="raised">
+    <div class="titlebar active">
+      <span class="titlebar-icon">❗</span>
+      <span class="titlebar-text">Üzenet</span>
+      <div class="titlebar-btns">
+        <button class="tb-btn tb-close" id="msgbox-close" aria-label="Bezárás">X</button>
+      </div>
+    </div>
+    <div class="msgbox-body">
+      <span class="msgbox-icon">❗</span>
+      <p class="msgbox-text"></p>
+    </div>
+    <div class="msgbox-buttons"></div>
+  </div>
+</div>
+
+<!-- ===== Window content templates ===== -->
+
+<template id="tpl-about">
+  <div class="menubar">Fájl&nbsp;&nbsp;Szerkesztés&nbsp;&nbsp;Súgó</div>
+  <textarea class="notepad-area" readonly spellcheck="false">Rezsek Máté Vencel
+webfejlesztő
+
+27 éves, BME-n mérnökinformatikus mester szakon végzett webfejlesztő vagyok Budapest XI. kerületéből. Szeretek különféle programokat készíteni szabadidőmben és munkahelyen egyaránt.
+
+Szeretek új technológiákkal megismerkedni, így ezt az oldalt is kísérletezésből építettem újra - ezúttal egy retro asztali operációs rendszer (Windows 95 stílus) formájában, csak sima HTML/CSS/JS-sel.</textarea>
+</template>
+
+<template id="tpl-timeline">
+  <table class="listview">
+    <thead>
+      <tr><th>Időszak</th><th>Hely</th><th>Leírás</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2011–2017</td>
+        <td>🎓 Szent Margit Gimnázium</td>
+        <td>—</td>
+      </tr>
+      <tr>
+        <td>2017–2021</td>
+        <td>🎓 BME — Alapképzés (BSc)</td>
+        <td>Villamosmérnöki karon mérnökinformatikus szakon szereztem diplomát. Szakdolgozatom során a Connect4 nevű társasjátékhoz fejlesztettem mesterséges intelligenciával működő algoritmusokat.</td>
+      </tr>
+      <tr>
+        <td>2020–</td>
+        <td>💼 Nova Services Zrt.</td>
+        <td>Egy magyarországi nagy biztosító cégnek fejlesztettem, ahol több projektben is részt vettem: KGFB biztosítás kötő, MFO biztosítás kötő és Élet biztosítás kötő alkalmazások. Utóbbi kettőnél már frontend vezetőfejlesztői szerepet töltöttem be.</td>
+      </tr>
+      <tr>
+        <td>2021–2024</td>
+        <td>🎓 BME — Mesterképzés (MSc)</td>
+        <td>Munka közben folytattam tanulmányaimat az egyetemen. Diplomamunkámat az AWS sokrétű szolgáltatásairól írtam.</td>
+      </tr>
+    </tbody>
+  </table>
+</template>
+
+<template id="tpl-projects">
+  <p class="folder-hint">2 elem</p>
+  <div class="folder-items">
+    <div class="icon oi" data-window="connect4" tabindex="0">
+      <div class="icon-glyph">🎮</div>
+      <div class="icon-label">connect4.exe</div>
+    </div>
+    <div class="icon oi" data-window="shopping" tabindex="0">
+      <div class="icon-glyph">🛒</div>
+      <div class="icon-label">bevasarlo_lista.exe</div>
+    </div>
+  </div>
+</template>
+
+<template id="tpl-connect4">
+  <img class="project-img" src="assets/connect4.png" alt="Connect4 AI">
+  <h3>Connect4 AI</h3>
+  <p>Egy telefonos alkalmazás, melyben játszani lehet a Connect4 játékkal. Egyszemélyes játékmódot is ki lehet próbálni, ekkor kétféle mesterséges intelligencia ellenfél közül lehet választani.</p>
+  <div class="chips">
+    <span class="chip sunken">React Native</span>
+    <span class="chip sunken">Typescript</span>
+    <span class="chip sunken">AI</span>
+    <span class="chip sunken">Neurális hálók</span>
+  </div>
+  <button class="raised install-btn">Telepítés</button>
+</template>
+
+<template id="tpl-shopping">
+  <img class="project-img" src="assets/shopping.png" alt="Bevásárló lista">
+  <h3>Bevásárló lista</h3>
+  <p>Sok funkciós bevásárló lista, mely websocket segítségével valós időben frissíti az adatokat. Több különleges funkcióval is rendelkezik. Egy ilyen, hogy a vásárláskor kapott blokkot képként fel lehet tölteni, amiből az alkalmazás kielemzi a termékek árát. Az alkalmazás backendje kivétel nélkül AWS szolgáltatásokon fut.</p>
+  <div class="chips">
+    <span class="chip sunken">React Native</span>
+    <span class="chip sunken">Typescript</span>
+    <span class="chip sunken">AWS</span>
+    <span class="chip sunken">Websocket</span>
+  </div>
+  <button class="raised install-btn">Telepítés</button>
+</template>
+
+<template id="tpl-tech">
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="frontend">Frontend</button>
+    <button class="tab-btn" data-tab="backend">Backend</button>
+    <button class="tab-btn" data-tab="eszkozok">Eszközök</button>
+    <button class="tab-btn" data-tab="nyelvek">Nyelvek</button>
+  </div>
+  <div class="tab-panels sunken">
+    <div class="tab-panel" data-panel="frontend"></div>
+    <div class="tab-panel hidden" data-panel="backend"></div>
+    <div class="tab-panel hidden" data-panel="eszkozok"></div>
+    <div class="tab-panel hidden" data-panel="nyelvek"></div>
+  </div>
+</template>
+
+<template id="tpl-namejegy">
+  <div class="about-os">
+    <img class="about-photo" src="assets/profil.jpg" alt="Rezsek Máté Vencel">
+    <h3>Rezsek Máté Vencel</h3>
+    <p>webfejlesztő</p>
+    <p class="about-copy">Készítette: Rezsek Máté Vencel · Copyright © 2025</p>
+    <p>
+      <a href="https://github.com/rezsekmv" target="_blank" rel="noopener">GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+</template>
+
+<template id="tpl-photo">
+  <img class="photo-full" src="assets/profil.jpg" alt="Rezsek Máté Vencel">
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
