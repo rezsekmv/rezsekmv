@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Máté Vencel Rezsek - CV</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      :root {
+        --navy: #1a2746;
+        --text: #23272f;
+        --gray: #6b7280;
+        --light-gray: #f3f4f6;
+        --lighter-gray: #fafbfc;
+        --white: #fff;
+        --border: #e5e7eb;
+        --pill-bg: #eaf0fa;
+        --shadow: 0 2px 8px rgba(26, 39, 70, 0.06);
+      }
+      html {
+        box-sizing: border-box;
+        font-size: 16px;
+        background: var(--lighter-gray);
+      }
+      *,
+      *:before,
+      *:after {
+        box-sizing: inherit;
+      }
+      body {
+        margin: 0;
+        color: var(--text);
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Arial,
+          sans-serif;
+        background: var(--lighter-gray);
+      }
+      .cv-container {
+        max-width: 900px;
+        margin: 32px auto;
+        background: var(--white);
+        box-shadow: 0 2px 12px rgba(26, 39, 70, 0.04);
+        border-radius: 14px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        background: #e8ecf5;
+        padding: 32px 32px 24px 32px;
+        border-bottom: 1.5px solid var(--border);
+        gap: 32px;
+      }
+      .profile-pic {
+        width: 96px;
+        height: 96px;
+        border-radius: 50%;
+        background: var(--navy);
+        object-fit: cover;
+        border: 3px solid var(--navy);
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        color: var(--white);
+        font-weight: bold;
+        letter-spacing: 2px;
+      }
+      .header-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-left: 48px;
+      }
+      .full-name {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin: 0 0 0.2em 0;
+        color: var(--navy);
+        letter-spacing: 1px;
+      }
+      .job-title {
+        font-size: 1.2rem;
+        font-weight: 500;
+        color: var(--gray);
+        margin: 0;
+      }
+      .cv-main {
+        display: flex;
+        flex-direction: row;
+        min-height: 600px;
+      }
+      aside {
+        background: var(--lighter-gray);
+        flex: 0 0 260px;
+        padding: 32px 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        border-right: 1.5px solid var(--border);
+      }
+      .aside-section {
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+      .aside-section:last-child {
+        margin-bottom: 0;
+      }
+      .section-title {
+        font-size: 1.28rem;
+        font-weight: 700;
+        color: var(--navy);
+        margin-bottom: 10px;
+        margin-top: 6px;
+        padding-left: 0;
+        letter-spacing: 0.5px;
+        background: none;
+      }
+      .contact-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.95rem;
+        color: var(--text);
+      }
+      .icon-square {
+        width: 28px;
+        height: 28px;
+        background: var(--navy);
+        color: var(--white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 6px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+      }
+      .icon-square i {
+        color: var(--white) !important;
+        font-size: 1rem;
+      }
+      .skills-category {
+        margin-bottom: 12px;
+      }
+      .skills-category-title {
+        margin-bottom: 8px;
+        font-weight: bold;
+      }
+      .skills-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .skill-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        min-width: 0;
+      }
+      .skill-name {
+        flex: 0 0 100px;
+        font-size: 0.98rem;
+        color: var(--navy);
+        font-weight: 500;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .skill-bar-container {
+        flex: 1 1 auto;
+        background: #e0e7ef;
+        border-radius: 4px;
+        height: 7px;
+        position: relative;
+        overflow: hidden;
+        margin: 0 4px;
+        min-width: 40px;
+      }
+      .skill-bar-fill {
+        background: var(--navy);
+        height: 100%;
+        border-radius: 4px;
+        position: absolute;
+        left: 0;
+        top: 0;
+      }
+      .cert-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .cert-item {
+        background: var(--lighter-gray);
+        border-radius: 8px;
+        padding: 8px 12px;
+        font-size: 0.97rem;
+        border-left: 4px solid var(--navy);
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      .cert-name {
+        font-weight: 600;
+      }
+      .cert-meta {
+        color: var(--gray);
+        font-size: 0.92rem;
+      }
+      main {
+        flex: 1 1 0%;
+        padding: 32px 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+        background: var(--white);
+      }
+      .profile-summary {
+        font-size: 0.95rem;
+        color: var(--text);
+        margin-bottom: 0;
+        line-height: 1.6;
+      }
+      /* Timeline Experience Section */
+      .timeline {
+        position: relative;
+        margin-left: 0;
+        padding-left: 36px;
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+        min-height: 60px;
+      }
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 14px;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: var(--navy);
+        border-radius: 2px;
+        z-index: 0;
+      }
+      .timeline-item {
+        position: relative;
+        display: flex;
+        align-items: flex-start;
+        min-height: 80px;
+      }
+      .timeline-dot {
+        position: absolute;
+        left: 7px;
+        top: 24px;
+        width: 18px;
+        height: 18px;
+        background: var(--white);
+        border: 4px solid var(--navy);
+        border-radius: 50%;
+        z-index: 2;
+        box-shadow: 0 2px 8px rgba(26, 39, 70, 0.08);
+      }
+      .timeline-card {
+        margin-left: 36px;
+        background: var(--light-gray);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        padding: 18px 22px 16px 22px;
+        min-width: 0;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .job-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 10px;
+      }
+      .job-title {
+        font-size: 1.08rem;
+        font-weight: 600;
+        color: var(--navy);
+      }
+      .job-company {
+        font-size: 1.05rem;
+        font-weight: 500;
+        color: var(--gray);
+      }
+      .job-dates {
+        font-size: 0.97rem;
+        color: var(--gray);
+        margin-left: auto;
+        font-style: italic;
+      }
+      .job-desc {
+        margin: 8px 0 0 0;
+        font-size: 0.98rem;
+        color: var(--text);
+        line-height: 1.5;
+      }
+      .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 6px;
+      }
+      .tech-pill {
+        background: var(--pill-bg);
+        color: var(--navy);
+        border-radius: 14px;
+        padding: 3px 10px;
+        font-size: 0.93rem;
+        font-weight: 500;
+        border: 1px solid var(--navy);
+      }
+      .edu-section,
+      .projects-section {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .edu-item,
+      .project-item {
+        background: none;
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        padding-left: 0;
+      }
+      .edu-title,
+      .project-title {
+        font-size: 1.03rem;
+        font-weight: 600;
+        color: var(--text);
+        margin-bottom: 0;
+      }
+      .edu-meta,
+      .project-meta {
+        font-size: 0.91rem;
+        color: var(--gray);
+        font-style: italic;
+        margin-bottom: 0;
+      }
+      .project-desc {
+        font-size: 0.95rem;
+        color: var(--text);
+        margin: 2px 0 0 0;
+        line-height: 1.5;
+      }
+      .project-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-top: 4px;
+      }
+      .project-tech-pill {
+        background: #f5f7fa;
+        color: var(--navy);
+        border-radius: 10px;
+        padding: 2px 8px;
+        font-size: 0.88rem;
+        font-weight: 400;
+        border: 1px solid #dbeafe;
+      }
+      .project-link {
+        color: var(--navy);
+        text-decoration: underline;
+        font-size: 0.91rem;
+        margin-top: 2px;
+      }
+      @media (max-width: 800px) {
+        .cv-container {
+          box-shadow: none;
+          border-radius: 0;
+        }
+        .cv-main {
+          flex-direction: column;
+        }
+        aside {
+          border-right: none;
+          border-bottom: 1.5px solid var(--border);
+          flex: none;
+        }
+        main {
+          padding: 28px 16px;
+        }
+        .timeline-card {
+          padding: 14px 10px 12px 14px;
+        }
+      }
+      @media (max-width: 600px) {
+        header {
+          flex-direction: column;
+          gap: 18px;
+          padding: 24px 10px 18px 10px;
+        }
+        .header-info {
+          align-items: center;
+          text-align: center;
+        }
+        .cv-container {
+          margin: 0;
+        }
+        aside {
+          padding: 20px 10px;
+        }
+        main {
+          padding: 18px 6px;
+        }
+        .timeline {
+          padding-left: 20px;
+        }
+        .timeline-card {
+          margin-left: 24px;
+        }
+      }
+      @media print {
+        html,
+        body {
+          background: var(--white) !important;
+          color: var(--text);
+          font-size: 12pt;
+          margin: 0;
+          padding: 0;
+        }
+        .cv-container {
+          max-width: 210mm;
+          min-height: 297mm;
+          box-shadow: none;
+          border-radius: 0;
+          margin: 0;
+          page-break-after: always;
+        }
+        .cv-main {
+          min-height: 0;
+        }
+        header,
+        aside,
+        main {
+          box-shadow: none;
+        }
+        @page {
+          size: A4;
+          margin: 18mm 12mm 18mm 12mm;
+        }
+        .cv-main {
+          flex-direction: row !important;
+        }
+        aside {
+          border-right: 1.5px solid var(--border);
+          border-bottom: none;
+        }
+      }
+      /* --- Experience Section: Single Job with Substages --- */
+      .main-job-header {
+        margin-top: 16px;
+        margin-bottom: 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      .main-job-title {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--navy);
+        margin-bottom: 2px;
+      }
+      .main-job-meta {
+        font-size: 0.97rem;
+        color: var(--gray);
+        font-weight: 400;
+        margin-bottom: 0;
+      }
+      .main-job-dates {
+        font-size: 0.93rem;
+        color: var(--gray);
+        font-style: italic;
+        margin-bottom: 0;
+      }
+      .substage-timeline {
+        margin-left: 0;
+        padding-left: 18px;
+        border-left: 3px solid #e0e7ef;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .substage-item {
+        display: flex;
+        align-items: flex-start;
+        min-height: 24px;
+      }
+      .substage-content {
+        margin-left: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      .substage-title {
+        font-size: 1.03rem;
+        font-weight: 600;
+        color: #23272f;
+        margin-bottom: 0;
+      }
+      .substage-dates {
+        font-size: 0.91rem;
+        color: var(--gray);
+        font-style: italic;
+        margin-bottom: 0;
+      }
+      .substage-desc {
+        font-size: 0.95rem;
+        color: var(--text);
+        margin: 2px 0 0 0;
+        line-height: 1.5;
+      }
+      .substage-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-top: 4px;
+      }
+      .substage-tech-pill {
+        background: #f5f7fa;
+        color: var(--navy);
+        border-radius: 10px;
+        padding: 2px 8px;
+        font-size: 0.88rem;
+        font-weight: 400;
+        border: 1px solid #dbeafe;
+      }
+      .projects-section {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .project-item {
+        background: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        position: relative;
+      }
+      .project-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .project-title {
+        font-size: 1.03rem;
+        font-weight: 600;
+        color: var(--text);
+        margin: 0;
+        flex: 1;
+      }
+      .project-meta {
+        color: var(--gray);
+        font-size: 0.91rem;
+        font-style: italic;
+        margin: 0;
+        flex-shrink: 0;
+      }
+      .project-desc {
+        color: var(--text);
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin: 2px 0 0 0;
+      }
+      .project-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-top: 4px;
+      }
+      .project-tech-pill {
+        background: #f5f7fa;
+        color: var(--navy);
+        border-radius: 10px;
+        padding: 2px 8px;
+        font-size: 0.88rem;
+        font-weight: 400;
+        border: 1px solid #dbeafe;
+      }
+      .lang-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        font-size: 0.98rem;
+        color: var(--text);
+      }
+      .lang-list li strong {
+        font-weight: 600;
+        color: var(--navy);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cv-container">
+      <header>
+        <img src="profile.png" alt="Máté Vencel Rezsek" class="profile-pic">
+        <div class="header-info">
+          <div class="full-name">Máté Vencel Rezsek</div>
+          <div class="job-title">Software Developer</div>
+        </div>
+      </header>
+      <div class="cv-main">
+        <aside>
+          <section class="aside-section">
+            <div class="section-title">Contact</div>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="icon-square"
+                  ><i class="fa-solid fa-envelope"></i
+                ></span>
+                rezsekmv@gmail.com
+              </div>
+              <div class="contact-item">
+                <span class="icon-square"
+                  ><i class="fa-solid fa-phone"></i
+                ></span>
+                +36 30 990 5544
+              </div>
+              <div class="contact-item">
+                <span class="icon-square"
+                  ><i class="fa-solid fa-location-dot"></i
+                ></span>
+                Budapest, District XI.
+              </div>
+            </div>
+          </section>
+          <section class="aside-section">
+            <div class="section-title">Skills</div>
+            <div class="skills-category">
+              <div class="skills-category-title">Frontend</div>
+              <div class="skills-list">
+                <div class="skill-row">
+                  <span class="skill-name">Typescript</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 90%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">Angular</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 100%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">React</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 90%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">React Native</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 80%"></span
+                  ></span>
+                </div>
+              </div>
+            </div>
+            <div class="skills-category">
+              <div class="skills-category-title">Backend</div>
+              <div class="skills-list">
+                <div class="skill-row">
+                  <span class="skill-name">Java</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 90%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">Spring</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 70%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">Python</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 70%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">Node.js</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 50%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">WS, REST</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 90%"></span
+                  ></span>
+                </div>
+              </div>
+            </div>
+            <div class="skills-category">
+              <div class="skills-category-title">DevOps</div>
+              <div class="skills-list">
+                <div class="skill-row">
+                  <span class="skill-name">Docker</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 70%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">Kubernetes</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 50%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">AWS</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 80%"></span
+                  ></span>
+                </div>
+              </div>
+            </div>
+            <div class="skills-category">
+              <div class="skills-category-title">Other</div>
+              <div class="skills-list">
+                <div class="skill-row">
+                  <span class="skill-name">Git</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 100%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">Jira</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 100%"></span
+                  ></span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">AI</span
+                  ><span class="skill-bar-container"
+                    ><span class="skill-bar-fill" style="width: 60%"></span
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="aside-section">
+            <div class="section-title">Certifications</div>
+            <div class="cert-list">
+              <div class="cert-item">
+                <span class="cert-name">Angular Workshop</span>
+                <span class="cert-meta">Angular Architects • 2025</span>
+              </div>
+              <div class="cert-item">
+                <span class="cert-name">AWS Certified Developer</span>
+                <span class="cert-meta">Amazon • 2024</span>
+              </div>
+            </div>
+          </section>
+          <section class="aside-section">
+            <div class="section-title">Languages</div>
+            <ul class="lang-list">
+              <li>
+                <strong>Hungarian</strong> -
+                <span class="cert-meta">native</span>
+              </li>
+              <li>
+                <strong>English</strong> -
+                <span class="cert-meta">conversational</span>
+              </li>
+            </ul>
+          </section>
+        </aside>
+        <main>
+          <section>
+            <div class="section-title">About Me</div>
+            <div class="profile-summary">
+              As a software developer, I view my profession not only as work but
+              also as a hobby. I'm a fast learner, and I'm particularly
+              motivated when exploring new technologies—currently, AI discovery
+              inspires me the most. I don't shy away from unknown challenges;
+              rather, they push me forward. My work is characterized by
+              efficiency, results-orientation, and deep technical knowledge,
+              supported by advanced communication skills. In my free time, I
+              enjoy sports, especially ball games.
+            </div>
+          </section>
+          <section>
+            <div class="section-title">Professional Experience</div>
+            <div class="main-job-header">
+              <span class="main-job-title">Full Stack Developer</span>
+              <span class="main-job-meta">Nova Services Ltd.</span>
+              <span class="main-job-dates">2020 - present</span>
+              <span class="substage-desc"
+                >At my workplace, I primarily work for the banking and insurance
+                sector.</span
+              >
+            </div>
+            <div class="substage-timeline">
+              <div class="substage-item">
+                <div class="substage-content">
+                  <span class="substage-title">Lead Developer</span>
+                  <span class="substage-dates">2022 - present</span>
+                  <span class="substage-desc"
+                    >In a short time, I gained enough experience to lead
+                    development teams of 5-6 people in both frontend and backend
+                    areas as a lead developer, while also coding.</span
+                  >
+                  <div class="substage-tech">
+                    <span class="substage-tech-pill">Angular</span>
+                    <span class="substage-tech-pill">Spring</span>
+                    <span class="substage-tech-pill">Java</span>
+                    <span class="substage-tech-pill">Docker</span>
+                    <span class="substage-tech-pill">Nginx</span>
+                    <span class="substage-tech-pill">Openshift</span>
+                  </div>
+                </div>
+              </div>
+              <div class="substage-item">
+                <div class="substage-content">
+                  <span class="substage-title">Frontend Developer</span>
+                  <span class="substage-dates">2021 - 2022</span>
+                  <span class="substage-desc"
+                    >I participated in developing Angular client-side and Spring
+                    BFF applications, for both web and mobile
+                    applications.</span
+                  >
+                  <div class="substage-tech">
+                    <span class="substage-tech-pill">Angular</span>
+                    <span class="substage-tech-pill">Spring</span>
+                    <span class="substage-tech-pill">Java</span>
+                    <span class="substage-tech-pill">Webview</span>
+                    <span class="substage-tech-pill">Docker</span>
+                    <span class="substage-tech-pill">Openshift</span>
+                  </div>
+                </div>
+              </div>
+              <div class="substage-item">
+                <div class="substage-content">
+                  <span class="substage-title">Java Developer</span>
+                  <span class="substage-dates">2020 - 2021</span>
+                  <span class="substage-desc"
+                    >I learned J2EE technology while developing a large banking
+                    application, where I created new features.</span
+                  >
+                  <div class="substage-tech">
+                    <span class="substage-tech-pill">Java</span>
+                    <span class="substage-tech-pill">Spring MVC</span>
+                    <span class="substage-tech-pill">Weblogic</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="edu-section">
+            <div class="section-title">Education</div>
+            <div class="edu-item">
+              <div class="edu-title">Computer Engineering MSc</div>
+              <div class="edu-meta">
+                Budapest University of Technology and Economics • 2021 - 2023
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-title">Computer Engineering BSc</div>
+              <div class="edu-meta">
+                Budapest University of Technology and Economics • 2017 - 2021
+              </div>
+            </div>
+          </section>
+          <section class="projects-section">
+            <div class="section-title">Projects</div>
+          <div class="project-item">
+            <div class="project-header">
+              <div class="project-title">Unibite Smart Mouthguard</div>
+              <div class="project-meta">2025</div>
+            </div>
+              <div class="project-desc">
+                Developed a comprehensive mobile application for a smart
+                mouthguard device, managing all device interactions similar to
+                smartwatch software. Contributed to embedded system development
+                and implemented Bluetooth Low Energy communication protocols.
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-pill">React Native</span>
+                <span class="project-tech-pill">Supabase</span>
+                <span class="project-tech-pill">Bluetooth LE</span>
+                <span class="project-tech-pill">Embedded Systems</span>
+                <span class="project-tech-pill">C++</span>
+              </div>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <div class="project-title">
+                  Inventory Management Application
+                </div>
+                <div class="project-meta">2024</div>
+              </div>
+              <div class="project-desc">
+                I developed a cross-platform inventory management application
+                built with Electron, featuring filtering, sorting, and barcode
+                scanning functionality.
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-pill">React</span>
+                <span class="project-tech-pill">Node.js</span>
+                <span class="project-tech-pill">Express</span>
+                <span class="project-tech-pill">SQLite</span>
+                <span class="project-tech-pill">Electron</span>
+              </div>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <div class="project-title">Portfolio Website</div>
+                <div class="project-meta">2024</div>
+              </div>
+              <div class="project-desc">
+                I created a developer portfolio website, which is currently
+                under maintenance.
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-pill">Svelte</span>
+                <span class="project-tech-pill">AWS</span>
+                <span class="project-tech-pill">SEO</span>
+                <span class="project-tech-pill">CSS</span>
+              </div>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <div class="project-title">Shopping List Application</div>
+                <div class="project-meta">2023</div>
+              </div>
+              <div class="project-desc">
+                In my MSc thesis, I developed a shopping list application
+                capable of receipt recognition, as well as real-time sharing and
+                editing.
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-pill">React Native</span>
+                <span class="project-tech-pill">Android</span>
+                <span class="project-tech-pill">AWS</span>
+                <span class="project-tech-pill">Serverless</span>
+                <span class="project-tech-pill">OAuth 2.0</span>
+              </div>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <div class="project-title">Connect4 AI</div>
+                <div class="project-meta">2020</div>
+              </div>
+              <div class="project-desc">
+                As part of my BSc thesis, I developed a mobile game called
+                Connect4, for which I created several AI-based opponents and
+                analyzed their different approaches.
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-pill">React Native</span>
+                <span class="project-tech-pill">Python</span>
+                <span class="project-tech-pill">AI</span>
+                <span class="project-tech-pill">Neural Networks</span>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
