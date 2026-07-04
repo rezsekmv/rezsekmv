@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rezsek Máté - Full Stack Fejlesztő Portfólió</title>
+<meta name="description" content="rezsekmv/eletut — egy webfejlesztő életútja repóban.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="repo-header">
+    <div class="breadcrumb">
+      <span class="repo-icon" aria-hidden="true">📁</span>
+      <a href="#readme">rezsekmv</a> <span class="sep">/</span> <strong>eletut</strong>
+      <span class="badge-public">Public</span>
+    </div>
+    <div class="repo-actions">
+      <button class="repo-btn" type="button" title="Ez csak dísz :)">👁 Watch <span class="count">1</span></button>
+      <button class="repo-btn" type="button" title="Ez csak dísz :)">⭐ Star <span class="count">1998</span></button>
+      <button class="repo-btn" type="button" title="Ez csak dísz :)">⑂ Fork <span class="count">2</span></button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <a class="tab active" href="#readme">&lt;/&gt; Code</a>
+    <span class="tab disabled" title="nincs ismert bug">! Issues <span class="tab-pill">0</span></span>
+    <span class="tab disabled" title="Ez csak dísz :)">⇄ Pull requests</span>
+    <span class="tab disabled" title="Ez csak dísz :)">▶ Actions</span>
+    <span class="tab disabled" title="Ez csak dísz :)">📖 Wiki</span>
+  </nav>
+
+  <div class="repo-body">
+
+    <main class="main-col">
+
+      <section class="file-list">
+        <div class="commit-bar">
+          <img class="avatar-sm" src="assets/profil.jpg" alt="rezsekmv">
+          <span class="commit-author">rezsekmv</span>
+          <span class="commit-msg-inline">chore: portfolio redesign</span>
+          <span class="commit-hash mono">f4e9a2c</span>
+          <a class="commits-link" href="#commits">12 commits</a>
+        </div>
+        <ul class="file-rows">
+          <li><a href="#readme"><span class="file-icon">📄</span><span class="file-name mono">rolam.md</span><span class="file-msg">docs: bemutatkozás</span><span class="file-time">2 éve</span></a></li>
+          <li><a href="#commits"><span class="file-icon">📂</span><span class="file-name mono">idovonal/</span><span class="file-msg">feat: MSc diploma</span><span class="file-time">1 éve</span></a></li>
+          <li><a href="#projektek"><span class="file-icon">📂</span><span class="file-name mono">projektek/</span><span class="file-msg">feat: bevásárló lista v2</span><span class="file-time">6 hónapja</span></a></li>
+          <li><a href="#languages"><span class="file-icon">📄</span><span class="file-name mono">skills.yaml</span><span class="file-msg">chore: skillek frissítése</span><span class="file-time">3 hónapja</span></a></li>
+          <li><a href="#readme"><span class="file-icon">🖼</span><span class="file-name mono">profil.jpg</span><span class="file-msg">docs: profilkép csere</span><span class="file-time">2 éve</span></a></li>
+        </ul>
+      </section>
+
+      <section class="readme" id="readme">
+        <div class="readme-head">📄 README.md</div>
+        <div class="readme-body">
+
+          <h1>Rezsek Máté Vencel</h1>
+          <p class="subtitle">webfejlesztő — Full Stack</p>
+
+          <div class="badges">
+            <span class="badge"><span class="badge-label">BME</span><span class="badge-value">MSc</span></span>
+            <span class="badge"><span class="badge-label">Budapest</span><span class="badge-value">XI. kerület</span></span>
+            <span class="badge"><span class="badge-label">kor</span><span class="badge-value">27</span></span>
+            <span class="badge"><span class="badge-label">status</span><span class="badge-value badge-green">fejleszt</span></span>
+          </div>
+
+          <p>27 éves, BME-n mérnökinformatikus mester szakon végzett webfejlesztő vagyok Budapest XI. kerületéből. Szeretek különféle programokat készíteni szabadidőmben és munkahelyen egyaránt.</p>
+          <p>Szeretek új technológiákkal megismerkedni, így ezt az oldalt is kísérletezésből építettem újra: ezúttal egy GitHub repó formájában mutatom be az életutamat, keretrendszer nélkül, sima HTML/CSS/JS-sel.</p>
+
+          <h2 id="projektek">Projektek</h2>
+
+          <article class="project" id="connect4">
+            <h3>Connect4 AI</h3>
+            <img src="assets/connect4.png" alt="Connect4 AI alkalmazás képernyőképe" loading="lazy">
+            <p>Egy telefonos alkalmazás, melyben játszani lehet a Connect4 játékkal. Egyszemélyes játékmódot is ki lehet próbálni, ekkor kétféle mesterséges intelligencia ellenfél közül lehet választani.</p>
+            <div class="topics">
+              <span class="topic">React Native</span>
+              <span class="topic">Typescript</span>
+              <span class="topic">AI</span>
+              <span class="topic">Neurális hálók</span>
+            </div>
+          </article>
+
+          <article class="project" id="shopping">
+            <h3>Bevásárló lista</h3>
+            <img src="assets/shopping.png" alt="Bevásárló lista alkalmazás képernyőképe" loading="lazy">
+            <p>Sok funkciós bevásárló lista, mely websocket segítségével valós időben frissíti az adatokat. Több különleges funkcióval is rendelkezik. Egy ilyen, hogy a vásárláskor kapott blokkot képként fel lehet tölteni, amiből az alkalmazás kielemzi a termékek árát. Az alkalmazás backendje kivétel nélkül AWS szolgáltatásokon fut.</p>
+            <div class="topics">
+              <span class="topic">React Native</span>
+              <span class="topic">Typescript</span>
+              <span class="topic">AWS</span>
+              <span class="topic">Websocket</span>
+            </div>
+          </article>
+
+          <h2 id="kapcsolat">Kapcsolat</h2>
+          <ul class="contact-list">
+            <li>🔗 GitHub: <a href="https://github.com/rezsekmv" target="_blank" rel="noopener">github.com/rezsekmv</a></li>
+            <li>🔗 LinkedIn: <a href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">linkedin.com/in/máté-rezsek</a></li>
+            <li>✉️ <a href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">Üzenj nekem</a></li>
+            <li>📄 <a href="#readme">Önéletrajz</a> <span class="muted">(ez a repó maga)</span></li>
+          </ul>
+
+        </div>
+      </section>
+
+      <section class="contrib-box">
+        <h3>1024 contribution az elmúlt évben</h3>
+        <div class="contrib-grid" id="contribGrid" aria-hidden="true"></div>
+      </section>
+
+      <section class="commits-section" id="commits">
+        <div class="commits-head">git log --oneline --graph</div>
+        <ul class="commit-list">
+
+          <li class="commit-row">
+            <img class="avatar-sm" src="assets/profil.jpg" alt="rezsekmv">
+            <div class="commit-main">
+              <div class="commit-msg-line">
+                <span class="commit-msg">feat(karrier): Nova Services Zrt. — KGFB/MFO/Élet biztosítás kötő, frontend lead</span>
+                <span class="chip chip-progress">folyamatban</span>
+                <button class="expand-btn" type="button" aria-expanded="false">▸ …</button>
+              </div>
+              <p class="commit-body hidden">Egy magyarországi nagy biztosító cégnek fejlesztettem, ahol több projektben is részt vettem: KGFB biztosítás kötő, MFO biztosítás kötő és Élet biztosítás kötő alkalmazások. Utóbbi kettőnél már frontend vezetőfejlesztői szerepet töltöttem be.</p>
+              <div class="commit-meta">
+                <button class="hash-chip mono" type="button" data-hash="a1c9e21">a1c9e21 📋</button>
+              </div>
+            </div>
+            <div class="commit-date">2020 – jelenleg</div>
+          </li>
+
+          <li class="commit-row">
+            <img class="avatar-sm" src="assets/profil.jpg" alt="rezsekmv">
+            <div class="commit-main">
+              <div class="commit-msg-line">
+                <span class="commit-msg">feat(oktatás): MSc diploma — AWS diplomamunka</span>
+                <button class="expand-btn" type="button" aria-expanded="false">▸ …</button>
+              </div>
+              <p class="commit-body hidden">Munka közben folytattam tanulmányaimat az egyetemen. Diplomamunkámat az AWS sokrétű szolgáltatásairól írtam.</p>
+              <div class="commit-meta">
+                <button class="hash-chip mono" type="button" data-hash="7f3b0d4">7f3b0d4 📋</button>
+              </div>
+            </div>
+            <div class="commit-date">2021 – 2024</div>
+          </li>
+
+          <li class="commit-row">
+            <img class="avatar-sm" src="assets/profil.jpg" alt="rezsekmv">
+            <div class="commit-main">
+              <div class="commit-msg-line">
+                <span class="commit-msg">feat(oktatás): mérnökinformatikus BSc diploma — Connect4 AI szakdolgozat</span>
+                <button class="expand-btn" type="button" aria-expanded="false">▸ …</button>
+              </div>
+              <p class="commit-body hidden">Villamosmérnöki karon mérnökinformatikus szakon szereztem diplomát. Szakdolgozatom során a Connect4 nevű társasjátékhoz fejlesztettem mesterséges intelligenciával működő algoritmusokat.</p>
+              <div class="commit-meta">
+                <button class="hash-chip mono" type="button" data-hash="2d8ac6b">2d8ac6b 📋</button>
+              </div>
+            </div>
+            <div class="commit-date">2017 – 2021</div>
+          </li>
+
+          <li class="commit-row">
+            <img class="avatar-sm" src="assets/profil.jpg" alt="rezsekmv">
+            <div class="commit-main">
+              <div class="commit-msg-line">
+                <span class="commit-msg">feat(oktatás): érettségi — Szent Margit Gimnázium</span>
+                <button class="expand-btn" type="button" aria-expanded="false">▸ …</button>
+              </div>
+              <p class="commit-body hidden">Az alapok: hat év a Szent Margit Gimnáziumban, mielőtt az egyetemi és szakmai idővonal elindult.</p>
+              <div class="commit-meta">
+                <button class="hash-chip mono" type="button" data-hash="e60b112">e60b112 📋</button>
+              </div>
+            </div>
+            <div class="commit-date">2011 – 2017</div>
+          </li>
+
+        </ul>
+      </section>
+
+    </main>
+
+    <aside class="sidebar">
+
+      <section class="side-box" id="about">
+        <h4>About</h4>
+        <p>Egy webfejlesztő életútja repóban. 📍 Budapest XI. · 🎓 BME MSc</p>
+        <p class="website-link">🔗 <a href="https://rezsekmv.hu" target="_blank" rel="noopener">rezsekmv.hu</a></p>
+        <div class="topics">
+          <span class="topic">webfejleszto</span>
+          <span class="topic">full-stack</span>
+          <span class="topic">bme</span>
+          <span class="topic">aws</span>
+        </div>
+      </section>
+
+      <section class="side-box" id="languages">
+        <h4>Languages</h4>
+        <div class="lang-bar">
+          <span style="width:22%;background:#3178c6" title="TypeScript 22%"></span>
+          <span style="width:14%;background:#f1e05a" title="JavaScript 14%"></span>
+          <span style="width:12%;background:#b07219" title="Java 12%"></span>
+          <span style="width:10%;background:#61dafb" title="React 10%"></span>
+          <span style="width:10%;background:#dd0031" title="Angular 10%"></span>
+          <span style="width:8%;background:#3572A5" title="Python 8%"></span>
+          <span style="width:6%;background:#6db33f" title="Spring 6%"></span>
+          <span style="width:6%;background:#339933" title="Node.js 6%"></span>
+          <span style="width:4%;background:#e38c00" title="SQL 4%"></span>
+          <span style="width:3%;background:#764abc" title="Redux 3%"></span>
+          <span style="width:5%;background:#6e7681" title="Git/Docker/AWS 5%"></span>
+        </div>
+        <ul class="lang-legend">
+          <li><i style="background:#3178c6"></i>TypeScript <span>22.0%</span></li>
+          <li><i style="background:#f1e05a"></i>JavaScript <span>14.0%</span></li>
+          <li><i style="background:#b07219"></i>Java <span>12.0%</span></li>
+          <li><i style="background:#61dafb"></i>React <span>10.0%</span></li>
+          <li><i style="background:#dd0031"></i>Angular <span>10.0%</span></li>
+          <li><i style="background:#3572A5"></i>Python <span>8.0%</span></li>
+          <li><i style="background:#6db33f"></i>Spring <span>6.0%</span></li>
+          <li><i style="background:#339933"></i>Node.js <span>6.0%</span></li>
+          <li><i style="background:#e38c00"></i>SQL <span>4.0%</span></li>
+          <li><i style="background:#764abc"></i>Redux <span>3.0%</span></li>
+          <li><i style="background:#6e7681"></i>Git/Docker/AWS <span>5.0%</span></li>
+        </ul>
+        <p class="spoken-langs"><strong>Beszélt nyelvek:</strong> magyar (anyanyelv), angol</p>
+      </section>
+
+      <section class="side-box">
+        <h4>Releases</h4>
+        <a class="release" href="#shopping">
+          <span class="tag-icon">🏷</span>
+          <span class="release-info">
+            <span class="release-title">v2.0 — Bevásárló lista <span class="chip chip-latest">Latest</span></span>
+            <span class="release-date">2024</span>
+          </span>
+        </a>
+        <a class="release" href="#connect4">
+          <span class="tag-icon">🏷</span>
+          <span class="release-info">
+            <span class="release-title">v1.0 — Connect4 AI</span>
+            <span class="release-date">2021</span>
+          </span>
+        </a>
+      </section>
+
+    </aside>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2025 Rezsek Máté Vencel · Készítette: Rezsek Máté Vencel</p>
+    <p class="footer-links">
+      <a href="https://github.com/rezsekmv" target="_blank" rel="noopener">GitHub</a>
+      <span class="sep">·</span>
+      <a href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-rezsek-078177254/" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </footer>
+
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
