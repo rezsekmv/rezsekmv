@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rezsek Máté - Full Stack Fejlesztő Portfólió</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ide">
+
+  <header class="titlebar">
+    <div class="titlebar-left">
+      <button class="hamburger" id="hamburger" aria-label="Menü megnyitása">☰</button>
+      <div class="traffic-lights" aria-hidden="true">
+        <span class="tl red"></span><span class="tl yellow"></span><span class="tl green"></span>
+      </div>
+    </div>
+    <div class="title-text">rezsekmv — REZSEK IDE</div>
+    <div class="titlebar-right"></div>
+  </header>
+
+  <div class="workbench">
+
+    <nav class="activitybar">
+      <button class="ab-icon active" data-panel="explorer" title="Explorer">📄</button>
+      <button class="ab-icon" data-panel="search" title="Search">🔍</button>
+      <button class="ab-icon" data-panel="scm" title="Source Control">⎇</button>
+      <button class="ab-icon" data-panel="ext" title="Extensions">🧩</button>
+    </nav>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">FELTÁRÁS</div>
+      <div class="tree-root">PORTFOLIO</div>
+      <ul class="tree">
+        <li class="tree-file selected" data-tab="rolam" data-label="rolam.md" data-icon="md" tabindex="0">
+          <span class="tree-icon md">📝</span>rolam.md
+        </li>
+        <li class="tree-file" data-tab="idovonal" data-label="idovonal.json" data-icon="json" tabindex="0">
+          <span class="tree-icon json">🗂</span>idovonal.json
+        </li>
+        <li class="tree-file" data-tab="skills" data-label="skills.yaml" data-icon="yaml" tabindex="0">
+          <span class="tree-icon yaml">⚙️</span>skills.yaml
+        </li>
+        <li class="tree-folder expanded" id="folder-projektek">
+          <div class="folder-label" tabindex="0">
+            <span class="chevron">▾</span><span class="tree-icon folder">📁</span>projektek
+          </div>
+          <ul class="tree-sub">
+            <li class="tree-file" data-tab="connect4" data-label="connect4-ai.md" data-icon="md" tabindex="0">
+              <span class="tree-icon md">📝</span>connect4-ai.md
+            </li>
+            <li class="tree-file" data-tab="bevasarlo" data-label="bevasarlo-lista.md" data-icon="md" tabindex="0">
+              <span class="tree-icon md">📝</span>bevasarlo-lista.md
+            </li>
+          </ul>
+        </li>
+        <li class="tree-file" data-tab="profil" data-label="profil.jpg" data-icon="img" tabindex="0">
+          <span class="tree-icon img">🖼</span>profil.jpg
+        </li>
+        <li class="tree-file" data-tab="kapcsolat" data-label="kapcsolat.http" data-icon="http" tabindex="0">
+          <span class="tree-icon http">⚡</span>kapcsolat.http
+        </li>
+      </ul>
+    </aside>
+
+    <main class="editor">
+      <div class="tabbar" id="tabbar">
+        <div class="tab active" data-tab="rolam">
+          <span class="tab-icon md">📝</span><span class="tab-label">rolam.md</span>
+          <button class="tab-close" aria-label="Bezárás">×</button>
+        </div>
+      </div>
+
+      <div class="editor-body" id="editorBody">
+
+        <section class="pane active" data-pane="rolam">
+          <div class="code-lines">
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-h">#&nbsp;</span><span class="md-h1">Rezsek Máté Vencel</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-h">##&nbsp;</span><span class="md-h2">webfejlesztő</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line current-line"><span class="ln"></span><span class="code"><span class="cursor"></span>27 éves, BME-n mérnökinformatikus mester szakon végzett webfejlesztő vagyok Budapest XI. kerületéből. Szeretek különféle programokat készíteni szabadidőmben és munkahelyen egyaránt.</span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code">Szeretek új technológiákkal megismerkedni, így ezt az oldalt is kísérletezésből, egy VS Code-ihlette fejlesztői felület formájában építettem újra.</span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-quote">&gt; 📍 Budapest, XI. kerület — 27 éves, Full Stack webfejlesztő</span></span></div>
+          </div>
+        </section>
+
+        <section class="pane" data-pane="idovonal">
+          <div class="code-lines">
+            <div class="line"><span class="ln"></span><span class="code"><span class="json-punc">[</span></span></div>
+
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">{</span></span></div>
+            <div class="line current-line"><span class="ln"></span><span class="code"><span class="cursor"></span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"idoszak"</span><span class="json-punc">:</span> <span class="json-str">"2011–2017"</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"hely"</span><span class="json-punc">:</span> <span class="json-str">"Szent Margit Gimnázium"</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"leiras"</span><span class="json-punc">:</span> <span class="json-str">"—"</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">},</span></span></div>
+
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">{</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"idoszak"</span><span class="json-punc">:</span> <span class="json-str">"2017–2021"</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"hely"</span><span class="json-punc">:</span> <span class="json-str">"BME — Alapképzés (BSc)"</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"leiras"</span><span class="json-punc">:</span> <span class="json-str">"Villamosmérnöki karon mérnökinformatikus szakon szereztem diplomát. Szakdolgozatom során a Connect4 nevű társasjátékhoz fejlesztettem mesterséges intelligenciával működő algoritmusokat."</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">},</span></span></div>
+
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">{</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"idoszak"</span><span class="json-punc">:</span> <span class="json-str">"2020–"</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"hely"</span><span class="json-punc">:</span> <span class="json-str">"Nova Services Zrt."</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"leiras"</span><span class="json-punc">:</span> <span class="json-str">"Egy magyarországi nagy biztosító cégnek fejlesztettem, ahol több projektben is részt vettem: KGFB biztosítás kötő, MFO biztosítás kötő és Élet biztosítás kötő alkalmazások. Utóbbi kettőnél már frontend vezetőfejlesztői szerepet töltöttem be."</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">},</span></span></div>
+
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">{</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"idoszak"</span><span class="json-punc">:</span> <span class="json-str">"2021–2024"</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"hely"</span><span class="json-punc">:</span> <span class="json-str">"BME — Mesterképzés (MSc)"</span><span class="json-punc">,</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="json-key">"leiras"</span><span class="json-punc">:</span> <span class="json-str">"Munka közben folytattam tanulmányaimat az egyetemen. Diplomamunkámat az AWS sokrétű szolgáltatásairól írtam."</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="json-punc">}</span></span></div>
+
+            <div class="line"><span class="ln"></span><span class="code"><span class="json-punc">]</span></span></div>
+          </div>
+        </section>
+
+        <section class="pane" data-pane="skills">
+          <div class="code-lines">
+            <div class="line current-line"><span class="ln"></span><span class="code"><span class="cursor"></span><span class="yaml-key">frontend</span><span class="yaml-punc">:</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Angular</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> React</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Redux</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> TypeScript</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> JavaScript</span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="yaml-key">backend</span><span class="yaml-punc">:</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Java</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Spring</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Node.js</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Python</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> SQL</span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="yaml-key">eszkozok</span><span class="yaml-punc">:</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Git</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> Docker</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> AWS</span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="yaml-key">nyelvek</span><span class="yaml-punc">:</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> magyar (anyanyelv)</span></div>
+            <div class="line"><span class="ln"></span><span class="code">&nbsp;&nbsp;<span class="yaml-punc">-</span> angol</span></div>
+          </div>
+        </section>
+
+        <section class="pane" data-pane="connect4">
+          <div class="code-lines">
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-h">#&nbsp;</span><span class="md-h1">Connect4 AI</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line current-line"><span class="ln"></span><span class="code"><span class="cursor"></span>Egy telefonos alkalmazás, melyben játszani lehet a Connect4 játékkal. Egyszemélyes játékmódot is ki lehet próbálni, ekkor kétféle mesterséges intelligencia ellenfél közül lehet választani.</span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-punc">![</span>screenshot<span class="md-punc">](</span><span class="md-link">assets/connect4.png</span><span class="md-punc">)</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-bold">tags:</span> React Native, Typescript, AI, Neurális hálók</span></div>
+          </div>
+          <div class="image-preview">
+            <div class="image-preview-header">assets/connect4.png</div>
+            <img src="assets/connect4.png" alt="Connect4 AI alkalmazás képernyőkép">
+            <div class="tag-row">
+              <span class="tag">React Native</span><span class="tag">Typescript</span><span class="tag">AI</span><span class="tag">Neurális hálók</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="pane" data-pane="bevasarlo">
+          <div class="code-lines">
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-h">#&nbsp;</span><span class="md-h1">Bevásárló lista</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line current-line"><span class="ln"></span><span class="code"><span class="cursor"></span>Sok funkciós bevásárló lista, mely websocket segítségével valós időben frissíti az adatokat. Több különleges funkcióval is rendelkezik. Egy ilyen, hogy a vásárláskor kapott blokkot képként fel lehet tölteni, amiből az alkalmazás kielemzi a termékek árát. Az alkalmazás backendje kivétel nélkül AWS szolgáltatásokon fut.</span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-punc">![</span>screenshot<span class="md-punc">](</span><span class="md-link">assets/shopping.png</span><span class="md-punc">)</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="md-bold">tags:</span> React Native, Typescript, AWS, Websocket</span></div>
+          </div>
+          <div class="image-preview">
+            <div class="image-preview-header">assets/shopping.png</div>
+            <img src="assets/shopping.png" alt="Bevásárló lista alkalmazás képernyőkép">
+            <div class="tag-row">
+              <span class="tag">React Native</span><span class="tag">Typescript</span><span class="tag">AWS</span><span class="tag">Websocket</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="pane image-pane" data-pane="profil">
+          <div class="image-viewer">
+            <div class="checkerboard">
+              <img src="assets/profil.jpg" alt="Rezsek Máté Vencel profilképe" class="profil-img">
+            </div>
+            <div class="zoom-label">50%</div>
+          </div>
+        </section>
+
+        <section class="pane" data-pane="kapcsolat">
+          <div class="code-lines">
+            <div class="line"><span class="ln"></span><span class="code"><span class="http-comment">### GitHub profil lekérése</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><a class="codelens" href="https://github.com/rezsekmv" target="_blank" rel="noopener">▷ Send Request</a></span></div>
+            <div class="line current-line"><span class="ln"></span><span class="code"><span class="cursor"></span><span class="http-method">GET</span> <a class="http-url" href="https://github.com/rezsekmv" target="_blank" rel="noopener">https://github.com/rezsekmv</a></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="http-comment">### LinkedIn profil lekérése</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><a class="codelens" href="https://www.linkedin.com/in/máté-rezsek-078177254/" target="_blank" rel="noopener">▷ Send Request</a></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="http-method">GET</span> <a class="http-url" href="https://www.linkedin.com/in/máté-rezsek-078177254/" target="_blank" rel="noopener">https://www.linkedin.com/in/máté-rezsek-078177254/</a></span></div>
+            <div class="line"><span class="ln"></span><span class="code"></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="http-comment">### Üzenj nekem</span></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><a class="codelens" href="https://www.linkedin.com/in/máté-rezsek-078177254/" target="_blank" rel="noopener">▷ Send Request</a></span></div>
+            <div class="line"><span class="ln"></span><span class="code"><span class="http-method">POST</span> uzenj-nekem</span></div>
+          </div>
+        </section>
+
+        <section class="pane empty-pane" data-pane="empty">
+          <div class="empty-msg">Nincs megnyitott fájl — válassz egyet a FELTÁRÁS panelból.</div>
+        </section>
+
+      </div>
+
+      <div class="terminal-panel" id="terminalPanel">
+        <div class="terminal-tabs">
+          <span class="terminal-tab active">TERMINÁL</span>
+          <button class="terminal-close" id="terminalClose" aria-label="Terminál bezárása">×</button>
+        </div>
+        <div class="terminal-body">
+          <div><span class="t-prompt">$</span> whoami</div>
+          <div class="t-output">Rezsek Máté Vencel — webfejlesztő (Full Stack)</div>
+          <div><span class="t-prompt">$</span> uptime</div>
+          <div class="t-output">27 év, Budapest XI.</div>
+          <div class="t-cursor-line"><span class="t-prompt">$</span> <span class="cursor"></span></div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <div class="status-left">
+      <span class="status-item">⎇ main</span>
+      <span class="status-item clickable" id="terminalToggle">TERMINÁL</span>
+    </div>
+    <div class="status-center">© 2025 Rezsek Máté Vencel</div>
+    <div class="status-right">
+      <span class="status-item">UTF-8</span>
+      <span class="status-item">Ln 12, Col 1</span>
+      <span class="status-item">Magyar</span>
+      <span class="status-item">❤ webfejlesztő</span>
+    </div>
+  </footer>
+</div>
+
+<div class="quickopen-overlay" id="quickOpenOverlay">
+  <div class="quickopen-box">
+    <input type="text" id="quickOpenInput" placeholder="Fájlok gyors megnyitása..." autocomplete="off">
+    <div class="quickopen-result" id="quickOpenResult">Írj be bármit — a Feltárás panelban minden fájl ott van, ahol lennie kell. (Esc a bezáráshoz)</div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
